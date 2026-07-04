@@ -1,53 +1,44 @@
-# WaterBuddy
+# 💧 WaterBuddy
 
-WaterBuddy is a lightweight, always-on-top virtual pet for macOS designed to live in your menu bar and seamlessly remind you to stay hydrated. Built entirely with Swift, SwiftUI, and the Swift Package Manager, WaterBuddy combines a native macOS experience with a charming pixel-art aesthetic.
+WaterBuddy is a cute, animated virtual pet that lives in your Mac's menu bar and walks onto your screen to remind you to drink water! 
 
-## Installation and Setup
+We all forget to hydrate when we're busy working. WaterBuddy makes it fun by tracking your daily progress and keeping you company throughout the day.
 
-1. **Download and Extract**: Download `WaterBuddy-Release.zip` from the Releases page and double-click to unzip the archive.
-2. **Move to Applications**: Drag the extracted `WaterBuddy.app` into your Mac's `Applications` folder for optimal system integration.
-3. **Bypass macOS Security (First Launch Only)**: 
-   Because WaterBuddy is an independently distributed application, macOS Gatekeeper will block it the first time you attempt to open it, warning that it is from an "unidentified developer".
-   * Right-click (or Control-click) `WaterBuddy.app` in Finder.
-   * Click **Open** from the context menu.
-   * When the security warning appears, click the **Open** button to proceed.
-   * *(Alternatively, if you double-clicked the app and received a block notification, navigate to System Settings > Privacy & Security, scroll down, and click "Open Anyway".)*
-4. **Hydrate!**: Look for the water drop icon in your Mac's menu bar at the top right of your screen. Click it to adjust your settings, view your dashboard, or wait for your new companion to remind you to drink.
+## 🚀 How to Get Started
 
-## Key Features
+It's super easy to install! Just follow these steps:
 
-* **Menu Bar Integration**: Operates quietly in your Mac's menu bar without cluttering your dock or interrupting your workflow.
-* **Animated Desktop Pet**: A fully animated pixel-art character walks onto your screen to deliver hydration reminders.
-* **SQLite Dashboard**: Automatically logs your daily water intake into a local SQLite database, displaying your progress, current streaks, and a 7-day history chart directly within the application.
-* **Audio and Banner Notifications**: Provides follow-up audio and system banner notifications if you happen to miss the floating reminder.
-* **Customizable Intervals**: Allows you to easily configure your daily goal, reminder interval, and snooze duration.
-* **Launch at Login**: Once installed, you can add WaterBuddy to your Mac's Login Items (System Settings > General > Login Items) so it starts automatically upon system boot.
+1. **Download the app**: Go to the [Releases](../../releases) page and download the `WaterBuddy-Release.zip` file.
+2. **Unzip it**: Double-click the downloaded zip file to extract `WaterBuddy.app`.
+3. **Move it**: Drag `WaterBuddy.app` into your Mac's `Applications` folder.
+4. **First time opening**: Because WaterBuddy is made by an indie developer, macOS Gatekeeper will block it if you just double-click it. 
+   * Instead, **Right-click** (or Control-click) on `WaterBuddy.app` and select **Open**.
+   * A warning will pop up. Just click the **Open** button anyway!
+5. **Look up!**: You will now see a tiny water drop icon (💧) in your menu bar at the top right of your screen. Click it to set your daily goals and wait for your buddy to appear!
 
-## For Developers
+---
 
-WaterBuddy is engineered entirely with Swift, SwiftUI, and SPM, and does not rely on legacy Xcode project files (`.xcodeproj`).
+## ✨ Fun Features
 
-### System Requirements
-* macOS 13 (Ventura) or later
-* Swift 5.8 or later
+* **Your Own Desktop Pet**: A fully animated character strolls across your screen when it's time to take a sip.
+* **Track Your Streaks**: The built-in dashboard tracks exactly how many glasses of water you drink and shows a beautiful 7-day history chart.
+* **Gentle Reminders**: If you happen to miss the floating pet, WaterBuddy will play a soft sound and show a standard macOS notification so you don't forget.
+* **Customize Everything**: You decide your daily goal, how often you want to be reminded, and how long to snooze!
+* **Quiet & Lightweight**: It stays completely out of your way in the menu bar and doesn't clutter your dock.
 
-### Build Instructions
-To compile the source code and generate a proper, double-clickable macOS application bundle (`.app`), execute the provided build script from your terminal:
+---
+
+## 🛠️ For Developers (Want to build it yourself?)
+
+WaterBuddy is built with 100% Swift and SwiftUI. It uses the Swift Package Manager (SPM) and requires no clunky Xcode project files!
+
+**Requirements:** macOS 13+ and Swift 5.8+
+
+If you want to compile the code yourself or change the character's sprites, just clone the repo and run the build script:
 
 ```bash
 chmod +x build_app.sh
 ./build_app.sh
 ```
 
-This automated script will perform the following actions:
-1. Compile the application in Release mode.
-2. Package the executable and sprite assets into a standard `WaterBuddy.app` bundle structure.
-3. Apply an ad-hoc code signature to the bundle.
-
-You can then launch the compiled application using the macOS open command:
-```bash
-open WaterBuddy.app
-```
-
-### Assets and Customization
-Character sprites are sourced from the "Pixel Dogs" and "GandalfHardcore 2D Character" asset packs. If you wish to modify the character, replace the `.png` files located in the `Sources/WaterBuddy/Resources` directory and rebuild the application.
+This will automatically compile a fresh `WaterBuddy.app` bundle in the folder for you!
