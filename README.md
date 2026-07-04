@@ -1,10 +1,10 @@
-# 💧 WaterBuddy
+# WaterBuddy
 
 WaterBuddy is a cute, animated virtual pet that lives in your Mac's menu bar and walks onto your screen to remind you to drink water! 
 
 We all forget to hydrate when we're busy working. WaterBuddy makes it fun by tracking your daily progress and keeping you company throughout the day.
 
-## 🚀 How to Get Started
+## How to Get Started
 
 It's super easy to install! Just follow these steps:
 
@@ -18,7 +18,7 @@ It's super easy to install! Just follow these steps:
 
 ---
 
-## ✨ Fun Features
+## Fun Features
 
 * **Your Own Desktop Pet**: A fully animated character strolls across your screen when it's time to take a sip.
 * **Track Your Streaks**: The built-in dashboard tracks exactly how many glasses of water you drink and shows a beautiful 7-day history chart.
